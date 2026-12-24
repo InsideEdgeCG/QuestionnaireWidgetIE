@@ -1,0 +1,28 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# Database backups
+*.backup
+*.dump
+
+# Operating system files
+.DS_Store
+Thumbs.db

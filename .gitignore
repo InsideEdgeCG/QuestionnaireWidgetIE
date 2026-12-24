@@ -1,0 +1,80 @@
+# ==========================================
+# Environment variables and credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+secrets/
+credentials/
+
+# ==========================================
+# Python backend
+# ==========================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# ==========================================
+# React frontend
+# ==========================================
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# ==========================================
+# PostgreSQL backups and data exports
+# ==========================================
+*.backup
+*.bak
+*.dump
+*.sql.gz
+*.csv
+*.xlsx
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# Original design and reference materials
+# ==========================================
+/0. concept image/
+/1. inside edge logo/
+/2. figma/
+
+# ==========================================
+# IDE and operating system files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary files and logs
+# ==========================================
+*.log
+*.tmp
+*.temp
+*.swp
+
+# ==========================================
+# Figma Make deployment metadata
+# ==========================================
+.figma/

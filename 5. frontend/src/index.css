@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Libre+Franklin:wght@600;700&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    background: #ffffff;
+    color: #4f5054;
+    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  button,
+  select {
+    cursor: pointer;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"]):focus-visible {
+    outline: 2px solid #00aeef;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .eyebrow {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    gap: 0.5rem;
+    color: #008fbe;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  .glow {
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(2px);
+    pointer-events: none;
+  }
+
+  .glow-one {
+    top: 5%;
+    right: -10%;
+    width: 36rem;
+    height: 36rem;
+    background: radial-gradient(circle, rgb(199 231 250 / 0.7), transparent 66%);
+  }
+
+  .glow-two {
+    bottom: -18%;
+    left: -8%;
+    width: 30rem;
+    height: 30rem;
+    background: radial-gradient(circle, rgb(224 241 249 / 0.65), transparent 68%);
+  }
+
+  .glow-three {
+    top: -20%;
+    left: 30%;
+    width: 44rem;
+    height: 44rem;
+    background: radial-gradient(circle, rgb(201 230 248 / 0.65), transparent 68%);
+  }
+}
